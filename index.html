@@ -1,1 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Projeto Web - Se Liga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <header>
+        <h1>Minha Página Interativa</h1>
+        <p>Educação Digital: Computação e IA — 1º Ano</p>
+    </header>
+
+    <main>
+        <!-- TELA 1 (Visível ao abrir o site) -->
+        <section id="tela-1" class="cartao">
+            <h2>Bem-vindo ao Projeto</h2>
+            <p>Clique no botão abaixo para acessar o conteúdo principal do trabalho.</p>
+            <button id="btn-avancar">Avançar</button>
+        </section>
+
+        <!-- TELA 2 (Começa escondida com a classe "escondido") -->
+        <section id="tela-2" class="cartao escondido">
+            <h2>Segunda Parte do Trabalho</h2>
+            <p>Aqui está o conteúdo revelado após o clique! Você pode adicionar textos, curiosidades ou informações do seu tema aqui.</p>
+            <button id="btn-voltar">Voltar</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
