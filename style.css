@@ -1,4 +1,3 @@
-/* Estilização direta da tag body */
 body {
     font-family: Arial, sans-serif;
     background-color: #f0f4f8;
@@ -8,12 +7,10 @@ body {
     text-align: center;
 }
 
-/* Estilização direta da tag h1 */
 h1 {
     color: #1a56db;
 }
 
-/* Estilização direta da tag p */
 p {
     font-size: 16px;
     line-height: 1.5;
@@ -36,8 +33,14 @@ button {
     font-size: 16px;
     border-radius: 6px;
     cursor: pointer;
+    margin-top: 10px;
 }
 
 button:hover {
     background-color: #1e429f;
+}
+
+/* Classe usada pelo JavaScript para esconder e mostrar as telas */
+.escondido {
+    display: none;
 }
