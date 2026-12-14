@@ -1,1 +1,43 @@
+/* Estilização direta da tag body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
 
+/* Estilização direta da tag h1 */
+h1 {
+    color: #1a56db;
+}
+
+/* Estilização direta da tag p */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.cartao {
+    background-color: #ffffff;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    background-color: #1a56db;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e429f;
+}
